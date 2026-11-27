@@ -22,7 +22,10 @@ nav {
     align-items: center;
     padding: 30px;
     border-bottom: 1px solid black;
-    background-color: rgb(0, 255, 119);
+    background-image: url(../img/1520163223387.jpeg);
+    background-position-y: 91%;
+
+    
 
 
 }
@@ -30,17 +33,26 @@ nav {
 .nav-image {
     width: 350px;
     height: 150px;
-    border: 1px solid black;
-    background-color: blue;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    font-size: 2.5rem;
+    color: rgb(253, 253, 253); 
+    
+    
 
 }
 
 .nav-button {
-    width: 100px;
-    height: 45px;
-    border: 1px solid black;
-    justify-self: center; 
-    background-color: blueviolet;
+    background-color: rgb(254, 254, 254);
+    color: rgb(0, 0, 0);
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    width: 150px;
+    margin: auto;
+    transform:translateY(45px);
+    border-radius: 7px;
 }
 
 main {
@@ -74,4 +86,74 @@ main {
 
 .box {
    background-color: brown;
+}
+
+/* Sökväg till bg-bild:   url(../img/car.png) */ No newline at end of file
+
+
+* {
+     box-sizing: border-box;
+     padding: 0;
+     margin: 0;
+}
+   
+body {
+
+    background: rgb(252, 251, 251);
+}
+
+.container-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+
+.card {
+    background: white;
+    width: 270px;
+    margin: 10px;
+    border-radius: 15px 15px;
+    border: 1px solid black;
+}
+
+.card-image {
+    height: 170px;
+    margin-bottom: 15px;
+    background-size: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+.car-1 {
+    background-image: url(../img/car.png);
+
+}
+.car-2 {
+    background-image: url(../img/car.png);
+
+}
+.car-3 {
+    background-image: url(../img/car.png);
+
+}
+
+.card p {
+    padding: 10px;
+    text-align: center;
+
+}
+
+
+h2 {
+    text-align: center;
+    padding: 10px;
+}
+
+.card a {
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    margin: 20px 50px;
 }
