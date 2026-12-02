@@ -125,15 +125,18 @@ body {
 }
 
 .car-1 {
-    background-image: url(../img/car.png);
+    background-image: url(../img/0177117007-0-.jpg.webp);
+    background-position: center;
 
 }
 .car-2 {
-    background-image: url(../img/car.png);
-
+    background-image: url(../img/tenis-fila-renno-vintage-se-azul-marinho-f0100198-5765-0.png.webp);
+    background-position: center;
 }
 .car-3 {
-    background-image: url(../img/car.png);
+    background-image: url(../img/tenis-fila-renno-vintage-se-bege-f01l00198-5578-0.jpg.webp);
+    background-position: center;
+    
 
 }
 
